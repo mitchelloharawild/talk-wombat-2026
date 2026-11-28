@@ -89,5 +89,10 @@ html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.photo-sl
 html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.live { padding: 40px 100px 110px !important; }
 html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.theme-hero { padding: 66px 100px !important; }
 
-/* communities: hex sticker pinned to the top right of the slide */
-.reveal .slides img.hex-corner { position: absolute; top: 50px; right: 70px; width: 280px; height: auto; max-width: none; max-height: none; margin: 0; }
+/* communities: hex sticker floated top right; text wraps around its hexagon outline */
+.reveal .slides img.hex-corner {
+  float: right; width: 280px; height: auto; max-width: none; max-height: none;
+  margin: -100px 0 0.5em 0.5em;
+  shape-outside: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  shape-margin: 0.6em;
+}
