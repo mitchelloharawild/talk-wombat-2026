@@ -63,6 +63,8 @@
 .reveal .slides .wall.lead-three img { height: 235px; }
 .reveal .slides .wall.lead-three img:first-child { grid-row: span 3; height: 733px; }
 .reveal .slides .wall.pair img { height: 734px; object-position: left; }
+.reveal .wall.bento > p { grid-template-columns: 455fr 396fr 624fr; }
+.reveal .slides .wall.bento img { height: 734px; }
 
 /* theme hero: rows of a word and a figure, the initials spelling TIME */
 .reveal .slides section.slide.theme-hero { padding: 66px var(--px); }

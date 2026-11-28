@@ -330,13 +330,13 @@ Royal South Yarra Lawn Tennis Club
 
 Keynote: Amanda Cox
 
-<!-- TODO: 2022 photos
 ## WOMBAT 2022 {.photo-slide .night .no-footer}
 
-::: {.wall}
-![](img/opening/2022-a.jpg){.nostretch}
+::: {.wall .bento}
+![](img/opening/2022-1-crop.jpg){.nostretch alt="Watching a visualisation on the big screen"}
+![](img/opening/2022-2-crop.jpg){.nostretch alt="Attendees at a table with coffee"}
+![](img/opening/2022-3-crop.jpg){.nostretch alt="A talk on athlete time-series data"}
 :::
--->
 
 ## 2024 {.past-event .night .no-footer kicker="Open the World with Open Source"}
 
