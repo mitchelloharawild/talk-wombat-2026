@@ -735,47 +735,36 @@ Krisanat Anukarnsakulchularp
 
 ## Thanks
 
-::: columns
-::: {.column width="50%"}
+<!-- TODO: attendee number -->
 
-::: {.callout-tip}
-## Speakers
-
-- 21 presenters & instructors
-- 8 tutorials
-- 12 invited talks
+::::::: {.stats}
+::: {.stat}
+[21]{.num} presenters & instructors
 :::
 
-::: {.fragment .fade-up}
-::: {.callout-warning}
-## Attendees
-
-- **Number** attendees over 2 days
-:::
+::: {.stat .fragment .fade-up}
+[8]{.num} tutorials
 :::
 
-:::
-::: {.column width="50%"}
-
-::: {.fragment .fade-up}
-::: {.callout-important}
-## Committee
-
-- 6 organising committee members
-- 12 volunteers across 2 days
-:::
+::: {.stat .fragment .fade-up}
+[12]{.num} invited talks
 :::
 
-::: {.fragment .fade-up}
-::: {.callout-note}
-## Monash
-
-- George and Di from the EBS department
-- Addy Khaneja from the events team
-:::
+::: {.stat .fragment .fade-up}
+[N]{.num} attendees over 2 days
 :::
 
+::: {.stat .fragment .fade-up}
+[6]{.num} organising committee members
 :::
+
+::: {.stat .fragment .fade-up}
+[12]{.num} volunteers across 2 days
+:::
+:::::::
+
+::: {.stats-credit .fragment .fade-up}
+With thanks to **George** and **Di** from the EBS department, and **Addy Khaneja** from the Monash events team
 :::
 
 ## Final remarks

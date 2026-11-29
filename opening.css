@@ -96,3 +96,9 @@ html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.theme-he
   shape-outside: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
   shape-margin: 0.6em;
 }
+
+/* thanks: big-number grid, 3 x 2, with a credit line underneath */
+.reveal .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px 64px; margin-top: 40px; }
+.reveal .slides .stats .stat p { margin: 0; font-size: 30px; line-height: 1.25; color: var(--grey); }
+.reveal .stats .num { display: block; margin-bottom: 8px; font-family: var(--display); font-weight: 700; font-size: 120px; line-height: 1; color: var(--navy); }
+.reveal .slides .stats-credit p { margin: 48px 0 0; font-size: 34px; color: var(--grey); }
