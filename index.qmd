@@ -193,13 +193,11 @@ What's on now and next, all day
 :::
 :::
 
-<!-- TODO: social event time and venue -->
-
 ::: {.fragment .fade-up}
 ::: {.callout-tip}
 ## Social event
-After the closing discussion\
-All welcome
+6:00–8:00 pm at [The Waterside](https://wombat.numbat.space/program/social.html)\
+508 Flinders St, Melbourne
 :::
 :::
 
@@ -774,6 +772,41 @@ Krisanat Anukarnsakulchularp
 
 - George and Di from the EBS department
 - Addy Khaneja from the events team
+:::
+:::
+
+:::
+:::
+
+## Final remarks
+
+::: columns
+::: {.column width="50%"}
+
+::: {.callout-tip}
+## Share the day
+* Post your experience with `#WOMBAT2026`
+* Tag the speakers you enjoyed
+:::
+
+::: {.fragment .fade-up}
+::: {.callout-note}
+## Recordings
+* Today's talks will be published on YouTube
+* We'll share them on our website, LinkedIn and Bluesky when they're ready
+:::
+:::
+
+:::
+::: {.column width="50%"}
+
+::: {.fragment .fade-up}
+::: {.callout-important}
+## Social event
+* 6:00–8:00 pm at [The Waterside](https://wombat.numbat.space/program/social.html)
+* 508 Flinders St (corner of King St), Melbourne
+* Level 1 Magic Tables, all welcome
+* Accessible entrance on King St
 :::
 :::
 
