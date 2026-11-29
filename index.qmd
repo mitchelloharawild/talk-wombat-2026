@@ -158,6 +158,11 @@ My team is hiring.\
 Ask me about it.
 :::
 
+::: {.sticker .yellow .fragment .fade-up}
+**I just wanted a sticker**\
+No message here, just sticker joy.
+:::
+
 :::
 :::
 
