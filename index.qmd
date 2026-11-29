@@ -637,7 +637,7 @@ Krisanat Anukarnsakulchularp
 
 ## Communities
 
-![](img/communities/communities-board.png){.nostretch fig-align="center" width="50%" style="margin-top: -40px;" fig-alt="Hex Stickers Communites Boards"}
+![](img/communities/communities-board.png){.nostretch fig-align="center" width="60%" style="margin-top: -30px;" fig-alt="Hex Stickers Communites Boards"}
 
 ## SSA SCV
 
@@ -673,11 +673,63 @@ Krisanat Anukarnsakulchularp
 
 ## OceaniaR
 
-**To come**
-
-## MBAt
+![](img/communities/oceaniar.png){.hex-corner .nostretch fig-alt="OceaniaR hex sticker"}
 
 *To come*
+
+## Monash University
+
+- [NUMBATs](https://numbat.space/)
+- [Business Analytics courses](https://numbat.space/courses.html)
+  - Bachelor of Commerce (Business Analytics)
+  - Master of Business Analytics (MBAt)
+- [MBAt internships](https://drive.google.com/file/d/1-9V1_6rL6zBJdyxWlRYOCnWpFvzHfJUO/view)
+- EBS ORA Hub
+
+## MBAt internship projects
+
+::: columns
+::: {.column width="50%"}
+
+***Exploring and interpreting data***
+
+- How does air quality affect blood donations? (**Red Cross Lifeblood**)
+- What factors lead to unhappy customers? (**Waterman**)
+- Analysis of member surveys (**Heritage New Zealand Pouhere Taonga**)
+
+:::
+::: {.column width="50%"}
+
+***Modelling / forecasting***
+
+- Forecasting stamp duty payments (**Department of Treasury & Finance**)
+- Optimising patient allocations (**Monash Health**)
+- Biodiversity impact of 2019/20 bushfires (**Vic. National Parks Association**)
+
+:::
+:::
+
+## MBAt internship projects
+
+::: columns
+::: {.column width="50%"}
+
+***Automation and tools***
+
+- Quarterly reporting for business partners (**AIA**)
+- Membership engagement dashboards (**Educate Plus**)
+- Tennis racquet recommendation system (**Tennis Australia**)
+
+:::
+::: {.column width="50%"}
+
+**Want to host a project?**
+
+- [Info for hosts](https://drive.google.com/file/d/1-9V1_6rL6zBJdyxWlRYOCnWpFvzHfJUO/view)
+- Contact: [damjan.vukcevic@monash.edu](mailto:damjan.vukcevic@monash.edu)
+
+:::
+:::
 
 ## EBS ORA Hub
 
