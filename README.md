@@ -47,3 +47,7 @@ Bio, around 15 words.
 ```
 
 With several presenters, `::: {.presenter .host}` adds a Host badge under the photo.
+
+## OBS scene collection
+
+`obs/build.py --install` builds the "WOMBAT 2026" OBS scene collection and copies it into `~/.config/obs-studio/basic/scenes/`. It needs Pillow and the obs-sidestep plugin. Scenes: Event slides (F1, Firefox window), Presenter slides (F2, HDMI capture card), Camera (F3) and Holding (F4). Both slide scenes show the OBSBot camera in an orange hexagon, which Sidestep moves out of the way of slide content. Asset paths are absolute, so re-run the script after moving the repo.

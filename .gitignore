@@ -2,3 +2,4 @@
 *.html
 !_extensions/**/*.html
 *_files/
+!obs/*.html
