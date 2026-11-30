@@ -744,7 +744,7 @@ Join here
   - Bachelor of Commerce (Business Analytics)
   - Master of Business Analytics (MBAt)
 - [MBAt internships](https://drive.google.com/file/d/1-9V1_6rL6zBJdyxWlRYOCnWpFvzHfJUO/view)
-- EBS ORA Hub
+- [EBS ORA Hub](https://numbats.github.io/ORAhub/)
 
 ## MBAt internship projects
 
