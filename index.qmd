@@ -35,7 +35,6 @@ Monash Business Analytics Team
 ::: {.incremental}
 * Open source tools for data analysis
 * Academia, industry and government together
-* New this year, the ORA Hub
 * Learn, discuss, meet someone new
 :::
 
@@ -43,6 +42,16 @@ Monash Business Analytics Team
 :::
 
 ![](img/opening/2025-4492.jpg){.image-right .nostretch alt="Attendees at WOMBAT 2025"}
+
+## EBS ORA Hub
+
+![](img/communities/ora-hub.png){.hex-corner .nostretch fig-alt="EBS ORA Hub hex sticker"}
+
+- New this year, the **Open Reproducible Analytics (ORA) Hub**.
+
+- Open source, reproducible tools with **real impact on industry and government**.
+
+- Chat with Di, Michael or Brett to find out more.
 
 ## Safety and help
 
