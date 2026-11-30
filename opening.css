@@ -122,6 +122,8 @@ html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.theme-he
 .reveal .hl { color: var(--navy); }
 .reveal .slides .thanks-team h3 { font-size: 32px; margin: 0 0 16px; }
 .reveal .slides .thanks-people img { display: block; height: 600px; width: auto; margin: 0 auto; }
+/* Reveal's max-width: 95% narrows the board without shortening it; keep its proportions instead */
+.reveal .slides .thanks-people img:not(.pixel) { object-fit: contain; }
 /* pixel wombat, ~20% wider than its natural shape; after the stats, a click cross-fades the presenters board into it */
 .reveal .slides .thanks-people img.pixel { width: 1010px; image-rendering: pixelated; }
 /* overlap, so there is never a blank moment: the incoming image starts at once, the outgoing one waits
