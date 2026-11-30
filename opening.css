@@ -15,6 +15,15 @@
 .reveal .slides .sponsor p { margin: 0; font-size: 31px; color: var(--grey); }
 .reveal .slides .sponsor img { display: block; width: 480px; height: auto; max-width: none; max-height: none; margin: 18px 0 22px; }
 
+/* visitors: overseas and interstate groups in one row of hexagon photos */
+.reveal .visitor-groups { display: flex; justify-content: space-between; margin-top: 90px; }
+.reveal .visitor-group { display: grid; grid-template-columns: repeat(4, 216px); grid-auto-rows: min-content; }
+.reveal .visitor-group + .visitor-group { grid-template-columns: repeat(2, 216px); }
+.reveal .slides .visitor-group > p { grid-column: 1 / -1; margin: 0 10px 40px; padding-bottom: 8px; border-bottom: 4px solid var(--orange); font-size: 31px; text-align: center; color: var(--grey); }
+.reveal .slides .visitor-group .presenter > p:has(img) { width: 196px; }
+.reveal .slides .visitor-group .presenter h3 { font-size: 32px; margin: 24px 0 10px; }
+.reveal .slides .visitor-group .presenter > p:not(:has(img)) { font-size: 25px; color: var(--grey); }
+
 /* organising committee */
 /* 3 x 2, second row shifted right; columns fit the longest surname on one line */
 .reveal .committee { display: grid; grid-template-columns: repeat(3, 476px); row-gap: 70px; margin-top: 80px; }
