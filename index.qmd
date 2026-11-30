@@ -648,7 +648,10 @@ Krisanat Anukarnsakulchularp
 
 - The Statistical Society of Australia connects statistics and data professionals through networking, career development, and accreditation resources.
 
-- [How to join](https://statsoc.org.au/How-to-join)
+::: {.qr-join}
+{{< qrcode https://statsoc.org.au/How-to-join width=220 height=220 >}}
+Join here
+:::
 
 ## rainbowR
 
@@ -656,9 +659,18 @@ Krisanat Anukarnsakulchularp
 
 - We are a friendly and safe community, providing opportunities for LGBTQ+ people with an interest in R to meet, chat and learn. To our straight, cis friends: we very much appreciate your allyship and your support of rainbowR, e.g. by sharing our information and posts on social media and by telling your friends and colleagues about us.
 
+## rainbowR
+
+![](img/communities/rainbowR-hex.png){.hex-corner .nostretch fig-alt="rainbowR hex sticker"}
+
 - We run activities and initiatives, including monthly [meet-ups](https://rainbowr.org/meetups.html), the [buddies](https://rainbowr.org/buddies.html) scheme, and a [book club](https://rainbowr.org/book-club.html).
 
 - If you are LGBTQ+ and want to join the rainbowR community, please fill in the [join](https://docs.google.com/forms/d/1y7SOWE3IW-fpR_5Cd4mK-CMUpFZ-hvhY4cTj34JqTVE/) form. We aim to respond within a couple of days. You’ll receive a personal welcome email and an invitation to the Slack group. In the sign-up form, you can also opt-in to our newsletter.
+
+::: {.qr-join}
+{{< qrcode https://docs.google.com/forms/d/1y7SOWE3IW-fpR_5Cd4mK-CMUpFZ-hvhY4cTj34JqTVE/ width=220 height=220 >}}
+Join here
+:::
 
 ## R Ladies+ Melbourne
 
@@ -668,11 +680,12 @@ Krisanat Anukarnsakulchularp
 
 - We host monthly meetups, ranging from hands-on workshops to networking events, providing opportunities to learn, connect and share experiences.
 
-- Explore our upcoming events: [link](https://www.meetup.com/rladies-melbourne/)
+- Explore our [upcoming events](https://www.meetup.com/rladies-melbourne/), [website](https://r-ladiesmelbourne.github.io/), and [Bluesky](https://bsky.app/profile/rladiesmelb.bsky.social)
 
-- Website: [link](https://r-ladiesmelbourne.github.io/)
-
-- Bluesky: [link](https://bsky.app/profile/rladiesmelb.bsky.social)
+::: {.qr-join}
+{{< qrcode https://www.meetup.com/rladies-melbourne/ width=220 height=220 >}}
+Join here
+:::
 
 ## OceaniaR
 
@@ -738,39 +751,67 @@ Krisanat Anukarnsakulchularp
 
 *To come*
 
-## Thanks
+## Thanks to our [21]{.hl} presenters & instructors {.thanks-people}
 
 <!-- TODO: attendee number -->
 
-::::::: {.stats}
-::: {.stat}
-[21]{.num} presenters & instructors
+:::::::: {.board-row}
+::: {.r-stack}
+![](img/speakers/wombat-pixel.png){.nostretch .pixel .fragment .fade-in fragment-index=3 fig-alt="The WOMBAT pixel wombat"}
+
+![](img/speakers/presenters-board.png){.nostretch .fragment .fade-out fragment-index=3 fig-alt="Honeycomb of the 21 presenters' and instructors' photos"}
 :::
 
-::: {.stat .fragment .fade-up}
+::::: {.stats .side-stats}
+::: {.stat .fragment .fade-up fragment-index=0}
 [8]{.num} tutorials
 :::
 
-::: {.stat .fragment .fade-up}
+::: {.stat .fragment .fade-up fragment-index=1}
 [12]{.num} invited talks
 :::
 
-::: {.stat .fragment .fade-up}
+::: {.stat .fragment .fade-up fragment-index=2}
 [N]{.num} attendees over 2 days
 :::
+:::::
+::::::::
 
-::: {.stat .fragment .fade-up}
-[6]{.num} organising committee members
+## Thanks to our organisers & volunteers {.thanks-team}
+
+::::: {.columns}
+::: {.column width="55%"}
+### [6]{.hl} organising committee
+
+![](img/committee/committee-board.png){.nostretch fig-alt="Honeycomb of the six organising committee members' photos: Mitchell O'Hara-Wild, Krisanat Anukarnsakulchularp, Maliny Po, Janith Wanniarachchi, Elio Campitelli and Tina Rashid Jafari"}
 :::
 
-::: {.stat .fragment .fade-up}
-[12]{.num} volunteers across 2 days
-:::
-:::::::
+::: {.column width="45%"}
+### Special thanks
 
-::: {.stats-credit .fragment .fade-up}
-With thanks to **George** and **Di** from the EBS department, and **Addy Khaneja** from the Monash events team
+::: {.special-thanks}
+- **George** & **Di**, EBS
+- **Addy Khaneja**, Monash Events
 :::
+
+### [12]{.hl} volunteers across 2 days
+
+::: {.volunteers}
+- Aditya Sharma
+- Alex Delamer
+- Amisha Vatsa
+- Duc Hoang
+- Gaurav Warke
+- Iris Nguyen
+- Linh Ngo
+- Mey Siv
+- Richa Anghan
+- Shravani Jadhav
+- Somya Verma
+- Vibhor Dabas
+:::
+:::
+:::::
 
 ## Final remarks
 

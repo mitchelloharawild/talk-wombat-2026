@@ -102,3 +102,35 @@ html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.theme-he
 .reveal .slides .stats .stat p { margin: 0; font-size: 30px; line-height: 1.25; color: var(--grey); }
 .reveal .stats .num { display: block; margin-bottom: 8px; font-family: var(--display); font-weight: 700; font-size: 120px; line-height: 1; color: var(--navy); }
 .reveal .slides .stats-credit p { margin: 48px 0 0; font-size: 34px; color: var(--grey); }
+
+/* community slides: join QR pinned bottom-right, clear of the hex in the top-right corner */
+.reveal .slides .qr-join {
+  position: absolute; right: 122px; bottom: 90px; width: 236px;
+  padding: 8px 8px 4px; background: #fff; border-radius: 8px;
+  text-align: center; font-size: 22px; line-height: 1.3; color: var(--grey);
+}
+.reveal .slides .qr-join .qrcode img,
+.reveal .slides .qr-join .qrcode canvas { display: block; margin: 0 auto; max-width: none; max-height: none; }
+.reveal .slides .qr-join p { margin: 6px 0 0; }
+
+/* thanks: stitched honeycomb photo boards (img/make-hex-boards.py) beside plain lists */
+.reveal .hl { color: var(--navy); }
+.reveal .slides .thanks-team h3 { font-size: 32px; margin: 0 0 16px; }
+.reveal .slides .thanks-people img { display: block; height: 600px; width: auto; margin: 0 auto; }
+/* pixel wombat, ~20% wider than its natural shape; after the stats, a click cross-fades the presenters board into it */
+.reveal .slides .thanks-people img.pixel { width: 1010px; image-rendering: pixelated; }
+/* overlap, so there is never a blank moment: the incoming image starts at once, the outgoing one waits
+   .7s before fading; visibility is transitioned too so Reveal doesn't hide the outgoing image instantly */
+.reveal .slides .thanks-people .r-stack img.fragment { transition: opacity 1s ease-in-out, visibility 1s ease-in-out; }
+.reveal .slides .thanks-people .r-stack img.pixel.fragment:not(.visible),
+.reveal .slides .thanks-people .r-stack img.fragment.fade-out.visible { transition-delay: .1s; }
+.reveal .thanks-people .board-row { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.reveal .thanks-people .side-stats { display: flex; flex-direction: column; gap: 36px; margin: 0; white-space: nowrap; }
+.reveal .thanks-people .side-stats .num { font-size: 104px; }
+.reveal .slides .thanks-team img { display: block; width: 100%; margin: 0; }
+.reveal .slides .volunteers ul, .reveal .slides .special-thanks ul { margin-block: 0; font-size: 24px; }
+.reveal .slides .volunteers ul { columns: 2; }
+.reveal .slides .volunteers li, .reveal .slides .special-thanks li { break-inside: avoid; margin: 0 0 .4em; }
+.reveal .slides .thanks-team .special-thanks + h3 { margin-top: 34px; }
+.reveal .slides .special-thanks ul { font-size: 30px; }
+.reveal .special-thanks strong { color: var(--navy); }
