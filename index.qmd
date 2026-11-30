@@ -697,7 +697,15 @@ Join here
 
 ![](img/communities/oceaniar.png){.hex-corner .nostretch fig-alt="OceaniaR hex sticker"}
 
-*To come*
+- **OceaniaR2026** was a great success with some amazing projects:
+    - [**pacificmapsR**](https://github.com/dicook/pacificmapsR): new ways to map Pacific nations
+    - [**ozcrime**](https://github.com/numbats/ozcrime): R package providing tidy Australian crime data
+    - [**mixcel**](https://github.com/mitchelloharawild/mixcel): Excel for R with all the awful metadata
+    - plus so much more!
+
+::: {.fragment}
+**Big reveal:** OceaniaR2027 is coming to **Fiji**. Stay tuned!
+:::
 
 ## Monash University
 
