@@ -74,7 +74,7 @@ and Business Statistics](https://www.monash.edu/business/ebs)
 
 - Chat with Di, Michael or Brett to find out more.
 
-## Welcome to our visitors {.visitors}
+## Our visiting speakers and instructors {.visitors}
 
 ::::::::: {.visitor-groups}
 :::::: {.visitor-group}
@@ -93,7 +93,7 @@ USA
 
 ### Azul<br>Garza
 
-San Francisco, USA
+USA
 :::
 
 ::: {.presenter}
@@ -121,15 +121,15 @@ From interstate
 
 ### Dean<br>Marchiori
 
-Sydney
+NSW
 :::
-
-<!-- TODO: confirm where Nick is visiting from -->
 
 ::: {.presenter}
 ![](img/speakers/nick-tierney.jpg){.nostretch alt="Nick Tierney"}
 
 ### Nick<br>Tierney
+
+Tasmania
 :::
 ::::::
 :::::::::
