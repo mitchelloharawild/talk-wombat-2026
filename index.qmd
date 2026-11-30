@@ -35,7 +35,7 @@ Monash Business Analytics Team
 ::: {.incremental}
 * Open source tools for data analysis
 * Academia, industry and government together
-* New this year, the ORA (Open Reproducible Analytics) Hub
+* New this year, the ORA Hub
 * Learn, discuss, meet someone new
 :::
 
