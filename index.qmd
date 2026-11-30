@@ -633,11 +633,31 @@ Co-Founder of TimeCopilot, co-creator of TimeGPT and former CTO of Nixtla.
 
 Krisanat Anukarnsakulchularp
 
-## Summary of the day
+## Summary of the day {.theme-hero .theme-summary .night .no-footer}
 
-<!-- TODO: highlights from the sessions -->
+::: {.theme-row .fragment .fade-up}
+[T]{.initial}imely [forecasts,]{.rest}
+:::
 
-*To come*
+::: {.theme-row .fragment .fade-up}
+[I]{.initial}nsights [into AI at work,]{.rest}
+:::
+
+::: {.theme-row .fragment .fade-up}
+[M]{.initial}odels [at work,]{.rest} [&]{.amp}
+:::
+
+::: {.theme-row .fragment .fade-up}
+[E]{.initial}xploration [of ideas]{.rest}
+:::
+
+## Something to think about
+
+::: {.incremental}
+- What's one idea from today you'd like to try when you get back to work?
+- Has your perspective on AI changed after today?
+- Who did you meet today that you'd like to keep in touch with?
+:::
 
 ## Communities
 
