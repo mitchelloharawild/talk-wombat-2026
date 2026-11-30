@@ -8,6 +8,13 @@
 .reveal .slides section.country .flags p:has(img) { display: flex; justify-content: center; gap: 36px; margin: 0; }
 .reveal .slides section.country .flags img { height: 64px; width: 128px; max-width: none; margin: 0; outline: 2px solid #fff; outline-offset: 0; }
 
+/* welcome: sponsor, beside a screenshot of the department website */
+.reveal .slides section.welcome img.site { display: block; width: 100%; height: auto; max-width: none; max-height: none; margin: 0; border: 3px solid var(--lavender); border-radius: 10px; box-sizing: border-box; }
+.reveal .slides section.welcome a:has(img) { border: 0; text-decoration: none; }
+.reveal .sponsor { margin-top: 70px; }
+.reveal .slides .sponsor p { margin: 0; font-size: 31px; color: var(--grey); }
+.reveal .slides .sponsor img { display: block; width: 480px; height: auto; max-width: none; max-height: none; margin: 18px 0 22px; }
+
 /* organising committee */
 /* 3 x 2, second row shifted right; columns fit the longest surname on one line */
 .reveal .committee { display: grid; grid-template-columns: repeat(3, 476px); row-gap: 70px; margin-top: 80px; }

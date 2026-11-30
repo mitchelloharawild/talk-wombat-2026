@@ -24,24 +24,43 @@ people joining us here in Naarm (Melbourne).
 ![](img/opening/flag-torres-strait-islander.svg){.nostretch alt="Torres Strait Islander flag"}
 :::
 
-## Welcome to WOMBAT
+## Welcome to WOMBAT {.welcome}
 
 ::: columns
-::: {.column width="54%"}
+::: {.column width="44%"}
 
 Workshop Organised by the\
 Monash Business Analytics Team
 
-::: {.incremental}
-* Open source tools for data analysis
-* Academia, industry and government together
-* Learn, discuss, meet someone new
+Celebrating our 10th anniversary
+
+::: {.sponsor}
+Sponsored by
+
+[![](img/sponsors/monash.svg){.nostretch alt="Monash University"}](https://www.monash.edu/business/ebs)
+
+[Department of Econometrics\
+and Business Statistics](https://www.monash.edu/business/ebs)
 :::
+
+:::
+::: {.column width="56%"}
+
+[![](img/sponsors/site-ebs.jpg){.site .nostretch alt="Website of the Department of Econometrics and Business Statistics"}](https://www.monash.edu/business/ebs)
 
 :::
 :::
 
-![](img/opening/2025-4492.jpg){.image-right .nostretch alt="Attendees at WOMBAT 2025"}
+## Yesterday's tutorials: open and reproducible {.photo-slide .night .no-footer}
+
+::: {.wall}
+![](img/day1/pricing.jpg){.nostretch alt="A tutorial on language model pricing"}
+![](img/day1/survival.jpg){.nostretch alt="Live coding a survival analysis"}
+![](img/day1/group.jpg){.nostretch alt="Working through a problem together"}
+![](img/day1/bayes.jpg){.nostretch alt="Explaining Bayesian forecasting"}
+![](img/day1/tsibble.jpg){.nostretch alt="Introducing tsibble for time series"}
+![](img/day1/tea.jpg){.nostretch alt="Conversations over morning tea"}
+:::
 
 ## EBS ORA Hub
 
@@ -49,7 +68,9 @@ Monash Business Analytics Team
 
 - New this year, the **Open Reproducible Analytics (ORA) Hub**.
 
-- Open source, reproducible tools with **real impact on industry and government**.
+- Open source tools, built in a responsible and reproducible way.
+
+- Connecting academics for **real impact on industry and government**.
 
 - Chat with Di, Michael or Brett to find out more.
 
