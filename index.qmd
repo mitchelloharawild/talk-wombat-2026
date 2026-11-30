@@ -645,15 +645,15 @@ Krisanat Anukarnsakulchularp
 ## Summary of the day {.theme-hero .theme-summary .night .no-footer}
 
 ::: {.theme-row .fragment .fade-up}
-[T]{.initial}imely [forecasts,]{.rest}
+[T]{.initial}imely [analysis and forecasts,]{.rest}
 :::
 
 ::: {.theme-row .fragment .fade-up}
-[I]{.initial}nsights [into AI at work,]{.rest}
+[I]{.initial}nsights [into AI usage,]{.rest}
 :::
 
 ::: {.theme-row .fragment .fade-up}
-[M]{.initial}odels [at work,]{.rest} [&]{.amp}
+[M]{.initial}odels [in production,]{.rest} [&]{.amp}
 :::
 
 ::: {.theme-row .fragment .fade-up}
