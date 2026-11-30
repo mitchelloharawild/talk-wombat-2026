@@ -646,7 +646,7 @@ Krisanat Anukarnsakulchularp
 
 ![](img/communities/ssa-scv.png){.hex-corner .nostretch fig-alt="SSA Statistical Computing and Visualisation hex sticker"}
 
-- The Statistical Society of Australia connects statistics and data professionals through networking, career development, and accreditation resources.
+- The [**Statistical Society of Australia**](https://statsoc.org.au/) connects statistics and data professionals through networking, career development, and accreditation resources.
 
 ::: {.qr-join}
 {{< qrcode https://statsoc.org.au/How-to-join width=220 height=220 >}}
@@ -657,17 +657,21 @@ Join here
 
 ![](img/communities/rainbowR-hex.png){.hex-corner .nostretch fig-alt="rainbowR hex sticker"}
 
-- We are a friendly and safe community, providing opportunities for LGBTQ+ people with an interest in R to meet, chat and learn. 
+- We are a **friendly and safe community**, providing opportunities for LGBTQ+ people with an interest in R to meet, chat and learn.
 
-- To our straight, cis friends: we very much appreciate your allyship and your support of rainbowR, e.g. by sharing our information and posts on social media and by telling your friends and colleagues about us.
+- **To our straight, cis friends:** we very much appreciate your allyship and your support of rainbowR, e.g. by sharing our information and posts on social media and by telling your friends and colleagues about us.
+
+- We run activities and initiatives, including monthly [meet-ups](https://rainbowr.org/meetups.html), the [buddies](https://rainbowr.org/buddies.html) scheme, and a [book club](https://rainbowr.org/book-club.html).
+
+- **Second rainbowR conference: June 8th–9th 2027.** The website is live at [conference2027.rainbowr.org](https://conference2027.rainbowr.org). We want to have an APAC satellite event: [join here](https://docs.google.com/forms/d/e/1FAIpQLSdIEr_NpZZ0XAOcEOvr2jO-coP66Hx6bUXxz0w44iShD1563w/viewform) if you'd like to help!
 
 ## rainbowR
 
 ![](img/communities/rainbowR-hex.png){.hex-corner .nostretch fig-alt="rainbowR hex sticker"}
 
-- We run activities and initiatives, including monthly [meet-ups](https://rainbowr.org/meetups.html), the [buddies](https://rainbowr.org/buddies.html) scheme, and a [book club](https://rainbowr.org/book-club.html).
+- If you are LGBTQ+ and want to join the rainbowR community, please fill in the [join form](https://docs.google.com/forms/d/1y7SOWE3IW-fpR_5Cd4mK-CMUpFZ-hvhY4cTj34JqTVE/). We aim to respond within a couple of days. You'll receive a personal welcome email and an invitation to the Slack group.
 
-- If you are LGBTQ+ and want to join the rainbowR community, please fill in the [join](https://docs.google.com/forms/d/1y7SOWE3IW-fpR_5Cd4mK-CMUpFZ-hvhY4cTj34JqTVE/) form. We aim to respond within a couple of days. You’ll receive a personal welcome email and an invitation to the Slack group. In the sign-up form, you can also opt-in to our newsletter.
+- In the sign-up form, you can also opt-in to our newsletter.
 
 ::: {.qr-join}
 {{< qrcode https://docs.google.com/forms/d/1y7SOWE3IW-fpR_5Cd4mK-CMUpFZ-hvhY4cTj34JqTVE/ width=220 height=220 >}}
@@ -678,11 +682,11 @@ Join here
 
 ![](img/communities/r-ladies.png){.hex-corner .nostretch fig-alt="R-Ladies+ Melbourne hex sticker"}
 
-- R-Ladies is a community dedicated to developing our members’ R skills and knowledge through social, collaborative learning and knowledge sharing.
+- R-Ladies is a community dedicated to developing our members’ R skills and knowledge through **social, collaborative learning** and knowledge sharing.
 
-- We host monthly meetups, ranging from hands-on workshops to networking events, providing opportunities to learn, connect and share experiences.
+- We host **monthly meetups**, ranging from hands-on workshops to networking events, providing opportunities to learn, connect and share experiences.
 
-- Explore our [upcoming events](https://www.meetup.com/rladies-melbourne/), [website](https://r-ladiesmelbourne.github.io/), and [Bluesky](https://bsky.app/profile/rladiesmelb.bsky.social)
+- Explore our [upcoming events](https://www.meetup.com/rladies-melbourne/), [website](https://r-ladiesmelbourne.github.io/), and [Bluesky](https://bsky.app/profile/rladiesmelb.bsky.social).
 
 ::: {.qr-join}
 {{< qrcode https://www.meetup.com/rladies-melbourne/ width=220 height=220 >}}
@@ -750,6 +754,8 @@ Join here
 :::
 
 ## EBS ORA Hub
+
+![](img/communities/ora-hub.png){.hex-corner .nostretch fig-alt="EBS ORA Hub hex sticker"}
 
 *To come*
 
