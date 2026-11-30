@@ -115,6 +115,8 @@ html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.theme-he
 .reveal .slides .qr-join .qrcode img,
 .reveal .slides .qr-join .qrcode canvas { display: block; margin: 0 auto; max-width: none; max-height: none; }
 .reveal .slides .qr-join p { margin: 6px 0 0; }
+/* variant placed after a .hex-corner sticker: floats under it so the text wraps around both */
+.reveal .slides .qr-join.qr-float { position: static; float: right; clear: right; margin: 0.5em 0 0.3em 0.6em; }
 
 /* thanks: stitched honeycomb photo boards (img/make-hex-boards.py) beside plain lists */
 .reveal .hl { color: var(--navy); }

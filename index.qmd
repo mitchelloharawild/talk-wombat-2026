@@ -795,6 +795,11 @@ Join here
 
 ![](img/communities/ora-hub.png){.hex-corner .nostretch fig-alt="EBS ORA Hub hex sticker"}
 
+::: {.qr-join .qr-float}
+{{< qrcode https://numbats.github.io/ORAhub/ width=220 height=220 >}}
+Learn more
+:::
+
 - The **Open Reproducible Analytics (ORA) Hub** is a new department initiative that shares the spirit of WOMBAT conference.
 
 - Open source tools for data analysis, built in a responsible and reproducible way.
