@@ -134,57 +134,26 @@ Tasmania
 ::::::
 :::::::::
 
-## Organising committee
+## Thank you
 
-::::::: {.committee}
-::: {.presenter}
-![](img/committee/mitchell-ohara-wild.jpg){.nostretch alt="Mitchell O'Hara-Wild"}
+- The EBS admin team
 
-### Mitchell<br>O'Hara-Wild
+- The Monash Business School Events team
 
-General chair
+- Our organising committee, who you'll meet shortly
+
+- Our speakers and instructors
+
+- And all of you, for joining us
+
+::: {.fragment .fade-up}
+::: {.callout-tip}
+## Enjoy the day!
+* Learn something from each other
+* Ask a question or two that gets people talking
+* Meet someone you'd like to work with
 :::
-
-::: {.presenter}
-![](img/committee/krisanat-anukarnsakulchularp.jpg){.nostretch alt="Krisanat Anukarnsakulchularp"}
-
-### Krisanat<br>Anukarnsakulchularp
-
-Program chair
 :::
-
-::: {.presenter}
-![](img/committee/maliny-po.jpg){.nostretch alt="Maliny Po"}
-
-### Maliny<br>Po
-
-Visitor logistics
-:::
-
-::: {.presenter}
-![](img/committee/janith-wanniarachchi.jpg){.nostretch alt="Janith Wanniarachchi"}
-
-### Janith<br>Wanniarachchi
-
-Webmaster & AV lead
-:::
-
-::: {.presenter}
-![](img/committee/elio-campitelli.jpg){.nostretch alt="Elio Campitelli"}
-
-### Elio<br>Campitelli
-
-Social media
-:::
-
-::: {.presenter}
-![](img/committee/tina-rashid-jafari.jpg){.nostretch alt="Tina Rashid Jafari"}
-
-### Tina<br>Rashid Jafari
-
-Volunteer lead
-:::
-:::::::
 
 ## Safety and help
 
@@ -351,6 +320,58 @@ What's on now and next, all day
 
 :::
 :::
+
+## Organising committee
+
+::::::: {.committee}
+::: {.presenter}
+![](img/committee/mitchell-ohara-wild.jpg){.nostretch alt="Mitchell O'Hara-Wild"}
+
+### Mitchell<br>O'Hara-Wild
+
+General chair
+:::
+
+::: {.presenter}
+![](img/committee/krisanat-anukarnsakulchularp.jpg){.nostretch alt="Krisanat Anukarnsakulchularp"}
+
+### Krisanat<br>Anukarnsakulchularp
+
+Program chair
+:::
+
+::: {.presenter}
+![](img/committee/maliny-po.jpg){.nostretch alt="Maliny Po"}
+
+### Maliny<br>Po
+
+Visitor logistics
+:::
+
+::: {.presenter}
+![](img/committee/janith-wanniarachchi.jpg){.nostretch alt="Janith Wanniarachchi"}
+
+### Janith<br>Wanniarachchi
+
+Webmaster & AV lead
+:::
+
+::: {.presenter}
+![](img/committee/elio-campitelli.jpg){.nostretch alt="Elio Campitelli"}
+
+### Elio<br>Campitelli
+
+Social media
+:::
+
+::: {.presenter}
+![](img/committee/tina-rashid-jafari.jpg){.nostretch alt="Tina Rashid Jafari"}
+
+### Tina<br>Rashid Jafari
+
+Volunteer lead
+:::
+:::::::
 
 ## Live program {.live}
 
