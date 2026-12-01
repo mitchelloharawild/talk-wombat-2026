@@ -676,7 +676,13 @@ Krisanat Anukarnsakulchularp
 
 ![](img/communities/ssa-scv.png){.hex-corner .nostretch fig-alt="SSA Statistical Computing and Visualisation hex sticker"}
 
+::: {style="margin-right: 290px;"}
 - The [**Statistical Society of Australia**](https://statsoc.org.au/) connects statistics and data professionals through networking, career development, and accreditation resources.
+
+- The [Statistical Computing and Visualisation Section](https://statsoc.org.au/Statistical-Computing-and-Visualisation-Section) supports computing and graphics, with state and national awards for impactful work.
+
+- 2026 SCV Award for Open Source Software by Students goes to Xueqi Ma for [**ggincerta**](https://maggiexma.github.io/ggincerta/), a ggplot2 extension for visualising uncertainty in spatial data.
+:::
 
 ::: {.qr-join}
 {{< qrcode https://statsoc.org.au/How-to-join width=220 height=220 >}}
@@ -830,7 +836,7 @@ Learn more
 :::
 
 ::: {.stat .fragment .fade-up fragment-index=2}
-[N]{.num} attendees over 2 days
+[> 100]{.num} attendees over 2 days
 :::
 :::::
 ::::::::
