@@ -131,11 +131,15 @@ html:is(.reveal-print, .print-pdf) .reveal.reveal .slides section.slide.theme-he
 .reveal .slides .qr-join .qrcode img,
 .reveal .slides .qr-join .qrcode canvas { display: block; margin: 0 auto; max-width: none; max-height: none; }
 .reveal .slides .qr-join p { margin: 6px 0 0; }
+/* variant placed after a .hex-corner sticker: floats under it so the text wraps around both */
+.reveal .slides .qr-join.qr-float { position: static; float: right; clear: right; margin: 0.5em 0 0.3em 0.6em; }
 
 /* thanks: stitched honeycomb photo boards (img/make-hex-boards.py) beside plain lists */
 .reveal .hl { color: var(--navy); }
 .reveal .slides .thanks-team h3 { font-size: 32px; margin: 0 0 16px; }
 .reveal .slides .thanks-people img { display: block; height: 600px; width: auto; margin: 0 auto; }
+/* Reveal's max-width: 95% narrows the board without shortening it; keep its proportions instead */
+.reveal .slides .thanks-people img:not(.pixel) { object-fit: contain; }
 /* pixel wombat, ~20% wider than its natural shape; after the stats, a click cross-fades the presenters board into it */
 .reveal .slides .thanks-people img.pixel { width: 1010px; image-rendering: pixelated; }
 /* overlap, so there is never a blank moment: the incoming image starts at once, the outgoing one waits
