@@ -1011,6 +1011,14 @@ Learn more
 :::
 :::
 
+::: {.fragment .fade-up}
+::: {.callout-warning}
+## Feedback
+* Help us make WOMBAT even better
+* Testimonials are very appreciated
+:::
+:::
+
 :::
 :::
 
