@@ -7,6 +7,16 @@ format:
     slide-number: false
     embed-resources: true
     css: opening.css
+pagetitle: "Welcome to WOMBAT 2026"
+date: 2026-12-01
+author: "Mitchell O'Hara-Wild"
+citation:
+  event-title: "WOMBAT 2026"
+  event-place: "Melbourne, Australia"
+  genre: "Welcome"
+slides-hub:
+  slug: wombat2026-event
+  listed: false
 ---
 
 ## Acknowledgement of Country {.country .plain .no-footer background-color="#2a1712" background-image="img/opening/country.svg"}
