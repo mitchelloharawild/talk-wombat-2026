@@ -14,7 +14,8 @@ citation:
   event-title: "WOMBAT 2026"
   event-place: "Melbourne, Australia"
   genre: "Welcome"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: wombat2026-event
   listed: false
 ---
